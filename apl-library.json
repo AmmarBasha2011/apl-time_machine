@@ -1,0 +1,20 @@
+{
+  "name": "time_machine",
+  "package": "time-machine",
+  "version": "1.0.0",
+  "title": "مكتبة time_machine — مكتبة time_machine للغة APL للغة APL",
+  "description": "مكتبة time_machine للغة APL. كلمات عربية للغة APL تلف حزمة time_machine.",
+  "entry": "time_machine_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "time-machine"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "time_machine"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-time_machine"
+}
