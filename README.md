@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة time_machine للغة APL
 
 مكتبة time_machine للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `time_machine`.
